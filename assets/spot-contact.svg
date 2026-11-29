@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" aria-hidden="true"><defs><pattern id="d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.1" fill="#00A0E9"/></pattern></defs><circle cx="100" cy="84" r="66" fill="#CDEBFA"/><circle cx="140" cy="50" r="36" fill="url(#d)"/>
+<rect x="66" y="22" width="68" height="120" rx="12" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="74" y="38" width="52" height="86" rx="3" fill="#F4F5F2"/>
+<path d="M78 46h30a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H86l-6 5v-5h-2a5 5 0 0 1-5-5v-8z" fill="#00A0E9"/>
+<path d="M122 76H96a5 5 0 0 0-5 5v8a5 5 0 0 0 5 5h18l6 5v-5h2z" fill="#FFFFFF" stroke="#1B222C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 104h30" fill="none" stroke="#E4007F" stroke-width="4" stroke-linecap="round"/>
+<path d="M92 30h16" fill="none" stroke="#1B222C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146 40a20 20 0 0 1 10 16M152 30a32 32 0 0 1 16 26M54 40a20 20 0 0 0-10 16M48 30a32 32 0 0 0-16 26" fill="none" stroke="#E4007F" stroke-width="4" stroke-linecap="round"/></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img"><title>パソコンと複合機のイラスト</title><defs><pattern id="d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.1" fill="#00A0E9"/></pattern></defs><rect width="400" height="260" fill="#CDEBFA"/><circle cx="320" cy="60" r="90" fill="url(#d)"/><circle cx="60" cy="230" r="70" fill="url(#d)" opacity=".6"/>
+<path d="M20 222h360" fill="none" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="150" width="190" height="10" rx="3" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M56 160v62M214 160v62" fill="none" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="66" y="50" width="130" height="84" rx="7" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="76" y="60" width="110" height="62" rx="3" fill="#F4F5F2"/>
+<rect x="90" y="96" width="12" height="18" fill="#00A0E9"/><rect x="108" y="82" width="12" height="32" fill="#E4007F"/><rect x="126" y="100" width="12" height="14" fill="#FFDC00"/><rect x="144" y="74" width="12" height="40" fill="#1B222C"/>
+<path d="M164 106l8-8 8 4" fill="none" stroke="#00A0E9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 134v16M140 134v16" fill="none" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M208 128h16v22h-16zM224 134h5a5 5 0 0 1 0 10h-5" fill="#E4007F" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 92l6-26h56l6 26" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M276 76h36" fill="none" stroke="#1B222C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="250" y="90" width="92" height="14" rx="4" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="244" y="104" width="104" height="74" rx="6" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="314" y="114" width="26" height="14" rx="2" fill="#00A0E9"/>
+<circle cx="320" cy="140" r="4" fill="#E4007F"/><circle cx="332" cy="140" r="4" fill="#FFDC00"/>
+<path d="M256 126h46" fill="none" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="256" y="178" width="80" height="44" rx="3" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M268 196h56" fill="none" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 222l-4-30h26l-4 30z" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39 192c0-16-4-24-12-30 2 10 4 18 4 30M39 192c0-18 4-28 14-34-4 12-6 22-6 34" fill="#00A0E9" stroke="#1B222C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>

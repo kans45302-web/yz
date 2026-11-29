@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img"><title>ホームページとGoogleマップ集客のイラスト</title><defs><pattern id="d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.1" fill="#E4007F"/></pattern></defs><rect width="400" height="260" fill="#FBD3E6"/><circle cx="320" cy="60" r="90" fill="url(#d)"/><circle cx="60" cy="230" r="70" fill="url(#d)" opacity=".6"/>
+<path d="M20 222h360" fill="none" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="44" width="200" height="134" rx="8" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 62h200" fill="none" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="56" cy="53" r="3" fill="#E4007F"/><circle cx="66" cy="53" r="3" fill="#FFDC00"/><circle cx="76" cy="53" r="3" fill="#00A0E9"/>
+<rect x="56" y="72" width="176" height="44" rx="4" fill="#FBD3E6"/>
+<path d="M68 88h80M68 102h52" fill="none" stroke="#E4007F" stroke-width="6" stroke-linecap="round"/>
+<rect x="56" y="126" width="52" height="40" rx="4" fill="#00A0E9"/><rect x="118" y="126" width="52" height="40" rx="4" fill="#FFDC00"/><rect x="180" y="126" width="52" height="40" rx="4" fill="#F4F5F2"/>
+<path d="M24 196h240l-12-18H36z" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="268" y="40" width="96" height="176" rx="14" fill="#FFFFFF" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="278" y="58" width="76" height="110" rx="3" fill="#CDEBFA"/>
+<path d="M278 92l30 18 46-30M300 58l10 110" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<path d="M316 120c-16-20-22-28-22-40a22 22 0 0 1 44 0c0 12-6 20-22 40z" fill="#E4007F" stroke="#1B222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="316" cy="80" r="8" fill="#FFFFFF" stroke="#1B222C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M276 182l4 8 9 1-6.5 6 1.5 9-8-4.4-8 4.4 1.5-9-6.5-6 9-1z" fill="#FFDC00" stroke="#1B222C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M302 182l4 8 9 1-6.5 6 1.5 9-8-4.4-8 4.4 1.5-9-6.5-6 9-1z" fill="#FFDC00" stroke="#1B222C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M328 182l4 8 9 1-6.5 6 1.5 9-8-4.4-8 4.4 1.5-9-6.5-6 9-1z" fill="#FFDC00" stroke="#1B222C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>

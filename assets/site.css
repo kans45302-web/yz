@@ -829,3 +829,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero .mv-card h1 { font-size: clamp(2rem, 1rem + 2.4vw, 3.125rem); }
 @media (min-width: 900px) { .hero .mv-card h1 .line { white-space: nowrap; } }
 @media (max-width: 560px) { .hero .mv-card h1 { font-size: clamp(1.875rem, 8.4vw, 2.375rem); } }
+
+/* 33年バッジ（読みやすく） */
+.hero .mv-card .hero-badge { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 0 2px; line-height: 1; padding: 0; text-align: center; }
+.hero .mv-card .hero-badge b { font-size: 3.25rem; line-height: .9; letter-spacing: -.02em; }
+.hero .mv-card .hero-badge span { font-size: 1.125rem; font-weight: 700; align-self: flex-end; margin: 0 0 4px 2px; }
+.hero .mv-card .hero-badge small { flex-basis: 100%; margin-top: 6px; font-size: .875rem; font-weight: 700; letter-spacing: .12em; white-space: nowrap; }
+@media (max-width: 900px) {
+  .hero .mv-card .hero-badge { width: 96px; height: 96px; top: -70px; right: 10px; }
+  .hero .mv-card .hero-badge b { font-size: 2.375rem; }
+  .hero .mv-card .hero-badge span { font-size: .9375rem; margin-bottom: 3px; }
+  .hero .mv-card .hero-badge small { font-size: .75rem; margin-top: 4px; }
+}
